@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Page not found</title>
+<meta name="robots" content="noindex">
+<script>
+  var old = "/zigporter-hacs";
+  var p = location.pathname;
+  if (p === old || p.indexOf(old + "/") === 0) {
+    location.replace("/zigporter-ha" + p.slice(old.length) + location.search + location.hash);
+  }
+</script>
+</head>
+<body>
+<p>Page not found.</p>
+</body>
+</html>
